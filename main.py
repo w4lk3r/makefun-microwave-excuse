@@ -1,6 +1,6 @@
 import os
 
-LINE = "I know your pizza's cold, but I keep turning the plate so nobody gets stuck with a warm slice."
+LINE = "I'm turning your burrito under my backup heater, formerly known as the light bulb."
 
 text = LINE + "\n"
 if not LINE.strip() or len(text) > 280:
